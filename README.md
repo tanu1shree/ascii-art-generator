@@ -1,7 +1,7 @@
 <div align="center">
 
 # ASCII Art Generator 𓂂🎨᤻ᜒ
-![ASCII Art Generator Demo](./assets/demo.gif)
+![ASCII Art Generator Demo](./demo.gif)
 
 Convert any image to colored ASCII art directly in your terminal, full color or grayscale, with an animate flag that draws it line by line.
 </div>
